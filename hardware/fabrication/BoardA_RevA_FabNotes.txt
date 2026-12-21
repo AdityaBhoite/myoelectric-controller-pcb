@@ -1,0 +1,92 @@
+BOARD A (MYOELECTRIC CONTROL MODULE), REV A: FABRICATION NOTES
+Design file: BoardA_MyoelectricControl.PcbDoc (Altium Designer 24.5.2)
+Designer: Aditya Bhoite
+Date: 18-12-2026
+
+STATUS: DESIGN STUDY. NOT RELEASED FOR PRODUCTION.
+All dimensions in mm unless stated.
+
+1. BOARD
+   Layers:              6
+   Finished thickness:  1.6 mm
+   Size:                65.0 x 45.0 mm, rectangular (outline in .GM)
+   Stackup:             JLCPCB JLC06161H-3313F
+   Copper:              outer layers (L1, L6) 1 oz; inner layers (L2 to L5) 0.5 oz
+   Surface finish:      ENIG, both sides (DEC-092)
+   Solder mask:         green, both sides
+   Silkscreen:          white, both sides
+
+2. FILES
+   Gerber RS-274X, mm, format 4:4. Origin = board outline lower-left corner (0, 0);
+   outline (0, 0) to (65, 45). All layers viewed from the top side.
+
+   L1  Top signal                                .GTL
+   L2  GND plane                                 .G1
+   L3  Power planes (V3V3_DIG, V5V0_AVDD split)  .G2
+   L4  Signal                                    .G3
+   L5  GND plane                                 .G4
+   L6  Bottom signal (analogue, electrodes)      .GBL
+   Top / bottom silkscreen                       .GTO / .GBO
+   Top / bottom solder mask                      .GTS / .GBS
+   Top / bottom paste                            .GTP / .GBP
+   Board outline                                 .GM
+   Drill (Excellon):
+     BoardA_MyoelectricControl-RoundHoles-Plated.TXT     plated round holes
+     BoardA_MyoelectricControl-RoundHoles-NonPlated.TXT  non-plated holes
+     BoardA_MyoelectricControl-SlotHoles-Plated.TXT      plated slots
+
+3. DRILL
+   Excellon, INCH, format 2:5, leading and trailing zeros kept.
+   Same origin as the Gerbers (checked: every via hole centred on its pads within
+   0.0002 mm on all six copper layers).
+   Hole sizes are finished sizes.
+
+   Tool  Size (mm)  Type             Qty  Use
+   T1    0.15       plated           13   vias
+   T2    0.20       plated           400  vias
+   T3    0.30       plated           12   vias
+   T4    0.60       plated slot      4    J601 USB-C shell
+   T5    0.65       non-plated       2    J601 locating pegs
+   T6    0.991      non-plated       3    J602
+   T7    2.40       non-plated       4    mounting holes MH1 to MH4
+   Total 438 (434 round holes, 4 slots).
+   0.15 mm finished holes are present (13).
+
+4. VIAS
+   425 vias (hole / pad): 13 at 0.15 / 0.25, 400 at 0.20 / 0.40, 12 at 0.30 / 0.60.
+   All vias tented both sides (DEC-080), except the 12 via-in-pad below.
+   U402 (WLP-20, 0.4 mm pitch, 0.25 mm round pads): 12 vias of 0.15 / 0.25 sit in
+   its pads and are open in the top mask. Fill and cap, IPC-4761 Type VII (DEC-071).
+   JLCPCB fills and caps vias 0.15 to 0.55 mm by default on 6 layers and above.
+
+5. CONTROLLED IMPEDANCE
+   50 ohm +/-10% single-ended and 90 ohm +/-10% differential on L1 and L6,
+   referenced to L2 and L5.
+   Single-ended: 0.151 mm track.
+   Differential (USB D+ / D-): 0.123 mm tracks, 0.127 mm gap.
+   Widths from JLCPCB's impedance calculator for stackup JLC06161H-3313F
+   (outer 1 oz, inner 0.5 oz) (DEC-052, DEC-053).
+
+6. SOLDER MASK AND SILKSCREEN
+   Solder mask dams narrower than 0.10 mm at U302, U402 and J601 may be removed
+   (gang relief) (DEC-056).
+   Silkscreen: minimum line 0.15 mm, minimum text height 1.0 mm.
+   8 pin-1 marks are 0.1 mm diameter circles drawn with a 0.1 mm line; they print
+   as solid 0.2 mm dots.
+
+7. NON-PLATED HOLES
+   No copper at non-plated holes; copper flashes at NPTH positions are hole-size
+   artefacts, remove in CAM (F-15).
+   J601 locating holes (0.65 mm, non-plated) sit 0.175 mm from J601's own pads, per
+   the connector maker's land pattern; accepted. The holes have no plating and no
+   net (F-16).
+
+8. MINIMUM FEATURES (measured from these Gerber and drill files)
+   Track:                      0.123 mm (USB pair)
+   Space between nets:         0.127 mm, all copper layers
+   Via:                        0.15 mm hole / 0.25 mm pad (ring 0.05 mm nominal;
+                               0.0499 in the 2:5 inch file from unit rounding)
+   Via hole to copper:         0.200 mm
+   Hole to hole:               0.207 mm (vias, same net)
+
+END OF NOTES

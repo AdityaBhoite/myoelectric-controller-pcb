@@ -1,0 +1,89 @@
+﻿Item,Qty,Designators,Value / part,Package / footprint,Spec from schematic,Manufacturer part number,Schematic description,Note
+1,4,"C101, C103, C122, C315",1 µF,0603,,,PACKAGE 0603,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+2,2,"C102, C120",10 µF,0805,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+3,11,"C104, C201, C202, C203, C204, C205, C208, C210, C211, C216, C316",100 nF,0402,,,PACKAGE 0402,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+4,7,"C105, C115, C218, C403, C405, C408, C409",100 nF,0402,"X7R, 16 V",,"100 nF X7R, 16 V 0402 (and 6 more notes in the schematic)",
+5,3,"C106, C307, C311",10 µF,0805,"X5R, 16 V",,"10 µF X5R 16 V, PACKAGE 0805 (and 2 more notes in the schematic)",
+6,3,"C107, C108, C109",22 µF,0805,"X5R, 10 V",,"X5R, 10 V 0805 (and 1 more notes in the schematic)",
+7,1,C110,4.7 µF,0805,"X7R, 16 V",,"4.7 µF X7R, 16 V 0805",
+8,2,"C111, C217",4.7 µF,0603,"X7R, 10 V",,"4.7 µF X7R, 10 V 0603 (and 1 more notes in the schematic)",
+9,1,C112,1 nF,0402,X7R,,1 nF X7R 0402,
+10,1,C113,100 pF,0402,C0G,,100 pF C0G 0402,
+11,1,C114,10 pF,0402,C0G,,10 pF C0G 0402,
+12,4,"C116, C117, C308, C312",100 nF,0402,X7R,,0.1 µF X7R 0402 (and 2 more notes in the schematic),
+13,2,"C118, C119",22 µF,0805,"X7R, 16 V",,"22 µF X7R, 16 V 0805",
+14,1,C121,47 µF,1206,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+15,3,"C123, C124, C207",1 µF,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+16,2,"C206, C209",4.7 µF,0603,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+17,2,"C212, C213",10 pF,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+18,2,"C214, C215",3.3 pF,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+19,10,"C301, C302, C303, C304, C305, C306, C309, C310, C314, C317",1 µF,0603,"X7R, 16 V",,"1 µF X7R 16 V, PACKAGE 0603 (and 1 more notes in the schematic)",
+20,1,C313,100 µF,1210,"X5R, 10 V",,"100 µF X5R 10 V, PACKAGE 1210",
+21,1,C318,22 µF,1206,"X5R, 16 V",,"22 µF X5R 16 V, PACKAGE 1206",
+22,1,C319,10 nF,0402,"X7R, 16 V",,"10nF, X7R, 16 V, Package 0402",
+23,16,"C320, C321, C322, C323, C324, C325, C326, C327, C328, C329, C330, C331, C332, C333, C334, C335",47 pF,0603,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+24,8,"C336, C337, C338, C339, C340, C341, C342, C343",2.2 nF,0603,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+25,1,C344,1.5 nF,0603,"C0G, 50 V, 5%",,"CAP 1.5nF C0G 5% 50V 0603, bias feedback (SBAS499C Fig 38)",
+26,3,"C401, C402, C406",1 µF,0402,"X7R, 10 V",,"CAP 1µF X7R 10V 0402, U401 input (and 2 more notes in the schematic)",
+27,2,"C404, C407",10 µF,0805,"X5R, 10 V",,"CAP 10µF X5R 10V 0603, VDD_ANA bulk (MAX86141 pin desc.) (and 1 more notes in the schematic)",
+28,4,"C410, C411, C504, C505",100 nF,0402,"X7R, 16 V, ±10%",,"CAP 100 nF ±10% X7R 16 V 0402, V+ bypass (SNOSD82D §8.2.1, §9) (and 3 more notes in the schematic)",
+29,1,C412,2.2 µF,0603,"X7R, 10 V, ±10%",,"CAP 2.2 µF ±10% X7R 10 V 0603, VDD bypass (DS-000347 Table 10, C2). Voltage and size are my choice",
+30,1,C413,10 nF,0402,"X7R, 16 V, ±10%",,"CAP 10 nF ±10% X7R 16 V 0402, VDDIO bypass (DS-000347 Table 10, C3)",
+31,1,C501,10 µF,0805,"X5R, 10 V, ±10%",,"CAP 10 µF ±10% X5R 10 V 0805, VDD/VDDH bulk (Raytac Ver. L §8.3 C11). Dielectric, voltage and size are my choice for DC-bias margin at 3.3 V",
+32,2,"C502, C503",6.8 pF,0402,"C0G, 50 V",,"CAP 6.8 pF ±0.25 pF C0G 50 V 0402, XL1 load cap (calculated, DEC-031) (and 1 more notes in the schematic)",
+33,1,C506,4.7 nF,0603,"X7R, 50 V, ±10%",,"CAP 4.7 nF ±10% X7R 50 V 0603, split termination common-mode capacitor (engineering judgement)",
+34,17,"D301, D302, D303, D304, D305, D306, D307, D308, D309, D310, D311, D312, D313, D314, D315, D316, D317",ESD9L5.0ST5G,SODFL1006X40N,,onsemi ESD9L5.0ST5G,,
+35,1,D501,ESD2CANFD24-Q1,SOT95P237X112-3N,,ESD2CANFD24-Q1 (suffix to confirm),"TVS dual bidirectional, ±24 V VRWM, 2.5 pF, SOT-23; CAN bus ESD (TI SLVSFW5D). Orderable suffix to confirm at BOM",
+36,1,D601,TPD4E05U06DQAR,SON50P100X55-10N,,TPD4E05U06DQAR,"TI TPD4E05U06 4-channel ESD protection array for high-speed interfaces, 10-pin USON (DQA)",
+37,1,J101,S2B-PH-SM4-TB,JST_S2B-PH-SM4-TB,,JST S2B-PH-SM4-TB,"JST PH 2-position side entry SMT connector, 2.0mm",
+38,1,J301,FH12-20S-0.5SH(55),FH12-20S-0.5SH,,Hirose FH12-20S-0.5SH(55),"Hirose FH12-20S-0.5SH(55). It is 0.5 mm pitch, 20 positions, bottom contact, right angle and SMT, which matches the DEC-016 spec.",
+39,1,J401,FH12-8S-0.5SH(55),FH12-8S-0.5SH,,Hirose FH12-8S-0.5SH(55),HRS_FH12-8S_OPTICS,
+40,1,J501,SM03B-GHS-TB,JST_SM03B-GHS-TB,,JST SM03B-GHS-TB,"CONN JST GH 3-pos 1.25 mm, side entry SMT, latching, 1 A 50 V; CAN to drive board (DEC-033)",
+41,1,J601,USB4105-GF-A,GCT_USB4105-GF-A,,GCT USB4105-GF-A,"CONN USB Type-C receptacle, USB 2.0, 16-pin, SMT top mount, 5 A VBUS (GCT USB4105)",
+42,1,L101,1.5 µH,INDM4040X210N,,Coilcraft XFL4020-152ME,"Coilcraft XFL4020-152ME, 4x4 mm",
+43,1,L102,8.2 µH,INDM4040X210N,,Coilcraft XGL4020-822MEC (DEC-057),"shielded, ≥1 A rated",
+44,1,L201,Ferrite 600R,0603,,,,Ferrite part number to select
+45,8,"R101, R105, R201, R301, R302, R303, R304, R305",10 kΩ,0402,,,PACKAGE 0402,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+46,1,R102,18 kΩ,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+47,1,R103,665 Ω,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+48,1,R104,20 kΩ,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+49,1,R106,1 MΩ,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+50,1,R107,180 kΩ,0402,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+51,2,"R108, R110",100 kΩ,0402,5%,,"100 kΩ, 5% 0402, (and 1 more notes in the schematic)",
+52,1,R109,1 MΩ,0402,5%,,5% 0402,
+53,1,R111,115 kΩ,0402,1%,,115 kΩ 1% 0402,
+54,1,R112,10 kΩ,0402,5%,,10 kΩ 5% 0402,
+55,1,R113,432 kΩ,0402,1%,,432 kΩ 1% 0402,
+56,1,R114,121 kΩ,0402,1%,,121 kΩ 1% 0402,
+57,2,"R202, R203",4.7 kΩ,0402,1%,,"RES 4.7kΩ 1% 0402, I2C SCL pull-up (and 1 more notes in the schematic)",
+58,2,"R204, R402",10 kΩ,0402,1%,,"RES 10kΩ 1% 0402, PPG_INT pull-up (and 1 more notes in the schematic)",
+59,1,R306,33 Ω,0402,,,"33 Ω, 0402",Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+60,2,"R307, R308",100 kΩ,0402,,,"100 kΩ, PACKAGE 0402",Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+61,16,"R309, R310, R311, R312, R313, R314, R315, R316, R317, R318, R319, R320, R321, R322, R323, R324",10 kΩ,0603,,,,Dielectric/voltage or tolerance not stated in the schematic: to define before purchase
+62,1,R325,1 MΩ,0402,1%,,"RES 1MΩ 1% 0603, bias feedback (SBAS499C Fig 38)",
+63,1,R326,100 kΩ,0603,1%,,"RES 100kΩ 1% 0603, bias electrode current limit (DEC-024)",
+64,3,"R401, R403, R404",100 kΩ,0402,1%,,"RES 100 kΩ 1% 0402, SPI3_CS_IMU pull-up so the IMU stays deselected during MCU reset (engineering judgement) (and 2 more notes in the schematic)",
+65,2,"R501, R502",60.4 Ω,0805,1%,,"RES 60.4 Ω 1% 0805, split termination half (ER-18) (and 1 more notes in the schematic)",
+66,2,"R601, R602",5.1 kΩ,0402,1%,,"RES 5.1 kΩ 1% 0402, CC1 sink pull-down Rd (DEC-018) (and 1 more notes in the schematic)",
+67,1,U101,BQ25185DLHR,SON40P220X80_HS-11N,,BQ25185DLHR,,
+68,1,U102,MAX17048,SON50P200X80_HS-9N,,MAX17048G+T10,,
+69,1,U103,TPS63020,SON50P300X100_HS-15N,,TPS63020DSJR,,
+70,1,U104,LTC3122EDE,SON50P300X80_HS-13N,,LTC3122EDE (orderable suffix to confirm),,
+71,1,U105,TPS7A4700RGWR,QFN65P500X500X100_HS-21N,,TPS7A4700RGWR,,
+72,1,U106,TPS7A2033PDBVR,SOT95P280X145-5N,,TPS7A2033PDBVR,"TI TPS7A2033 300 mA ultra-low-noise low-IQ LDO, fixed 3.3 V, SOT-23-5 (DBV)",
+73,2,"U107, U403",SN74LVC1T45DBVR,SOT95P280X145-6N,,SN74LVC1T45DBVR,"TI SN74LVC1T45 single-bit dual-supply level translator, SOT-23-6 (DBV) (and 1 more notes in the schematic)",
+74,1,U201,STM32U575VI,QFP50P1600X1600X160-100N,,STM32U575VIT6 (DEC-051),,
+75,1,U202,W25Q128JVPIQ,SON127P600X80_HS-9N,,W25Q128JVPIQ,"IC FLASH 128Mbit QSPI 2.7-3.6V WSON-8 6x5, QE=1 fixed",
+76,1,U301,ADS1299-8,QFP50P1200X1200X120-64N,,ADS1299IPAGR,"8-Channel, 24-Bit Analog Front-End for Biopotential Measurements (TQFP-64)",
+77,1,U302,SiT8021AI-J4-XXS-2.048000E,BGA4C41P2X2_84X154X60N,,SiT8021AI-J4-XXS-2.048000 (packaging letter to confirm),"SiTime SiT8021 2.048 MHz MEMS oscillator, 1.5 x 0.8 mm CSP, wide Vdd",
+78,1,U401,TPS7A2018PDBVR,SOT95P280X145-5N,,TPS7A2018PDBVR,"TI TPS7A2018 300 mA ultra-low-noise low-IQ LDO, fixed 1.8 V, SOT-23-5 (DBV)",
+79,1,U402,MAX86141,BGA20C40P5X4_205X185X50N,,MAX86141ENP+T,"ADI MAX86141 dual-channel optical PPG AFE with LED drivers, 20-bump WLP",
+80,1,U404,TMP117AIDRVR,SON65P200X80-6N,,TMP117AIDRVR,"TI TMP117 high-accuracy digital temperature sensor, I2C, WSON-6 (DRV)",
+81,1,U405,ICM-42688-P,LGA50P300X250X97-14N,,ICM-42688-P,"IC 6-axis IMU, SPI/I2C/I3C, LGA-14 2.5 x 3 mm (TDK DS-000347 Rev 1.2)",
+82,1,U501,MDBT50Q-1MV2,RAYTAC_MDBT50Q-1MV2,,Raytac MDBT50Q-1MV2,"MODULE BLE nRF52840, chip antenna, 10.5 x 15.5 x 2.05 mm, 61-pad SMD (Raytac spec Ver K)",
+83,1,U502,TCAN3413DDFR,SOT65P280X110-8N,,TCAN3413DDFR (suffix to confirm),"IC CAN-FD transceiver, 3.3 V VCC, separate VIO, SOT-23-8 (TI SLLSFS8A, DEC-011). Orderable suffix to confirm at BOM",
+84,1,Y201,16MHz,OSCCC250X200X60-4N,,ECS-160-8-36CKM,"XTAL 16MHz 8pF ±10ppm 80Ω 2.5x2.0mm, ECS-160-8-36CKM (ECS ECX-2236)",
+85,2,"Y202, Y501",32.768kHz,XTAL200X120X60-2N,,ECS-.327-6-12-TR,"XTAL 32.768kHz 6pF ±20ppm 90kΩ 2.0x1.2mm, ECS-.327-6-12-TR (ECS ECX-12) (and 1 more notes in the schematic)",
+
+,,"Not in BOM: J602 (Tag-Connect pad footprint, no part fitted (cable presses on)); NT401 (net tie, copper only); TP501 (test pad, copper only); TP502 (test pad, copper only); TP503 (test pad, copper only); TP504 (test pad, copper only); TP505 (test pad, copper only)"
+,,"Design study: designed, not built. Nothing has been purchased. Part numbers are as recorded in the design; suffixes marked ""to confirm"" are open."
